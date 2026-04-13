@@ -1,0 +1,33 @@
+{
+  "name": "Foodie Elite - Recipe Manager",
+  "short_name": "Foodie",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f0f3f7",
+  "theme_color": "#6c5ce7",
+  "orientation": "portrait-primary",
+  "categories": ["food", "lifestyle"],
+  "description": "A beautiful offline-ready recipe management app. Save your favorite recipes and access them anywhere, anytime.",
+  "icons": [
+    {
+      "src": "img/icon-192.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "img/icon-192.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "img/icon-192.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192"
+    }
+  ]
+}

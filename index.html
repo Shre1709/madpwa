@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foodie Elite | Recipe Manager PWA</title>
+  
+  <link rel="manifest" href="./manifest.json">
+  <link rel="apple-touch-icon" href="./img/icon-192.svg">
+  <link rel="icon" type="image/svg+xml" href="./img/icon-192.svg">
+  <meta name="theme-color" content="#6c5ce7">
+  <meta name="description" content="A beautiful offline-ready recipe management app">
+  <meta name="color-scheme" content="light">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+
+  <nav class="z-depth-2">
+    <div class="nav-wrapper container">
+      <a href="./" class="brand-logo">🍽️ Foodie Elite</a>
+      <a href="#" data-target="mobile-menu" class="sidenav-trigger right" aria-label="Open navigation menu">
+        <i class="material-icons">menu</i>
+      </a>
+      <div class="nav-status" id="nav-status" style="color: white; font-size: 0.9rem;"></div>
+    </div>
+  </nav>
+
+  <ul class="sidenav" id="mobile-menu">
+    <li><div class="user-view">
+      <div class="background user-view-bg"></div>
+      <span class="white-text name">Foodie Elite</span>
+      <span class="white-text email" id="menu-status">🟢 Online & Ready</span>
+    </div></li>
+    <li><a href="./"><i class="material-icons">home</i>Home</a></li>
+    <li><div class="divider"></div></li>
+    <li><a class="subheader">App Info</a></li>
+    <li><a class="waves-effect" id="recipe-count" href="#!">Recipes: 0</a></li>
+    <li><a class="waves-effect" href="#!" onclick="exportRecipes(event)"><i class="material-icons">download</i>Export Recipes</a></li>
+    <li><a class="waves-effect" href="#!" onclick="clearAllRecipes(event)"><i class="material-icons">delete_sweep</i>Clear All</a></li>
+  </ul>
+
+  <main class="container recipe-container">
+    <h5 class="center-align subheader-text">Digital Recipe Vault</h5>
+    <div id="recipe-list"></div>
+  </main>
+
+  <div class="fixed-action-btn">
+    <a class="btn-floating btn-large add-btn-main sidenav-trigger" data-target="side-form" aria-label="Add Recipe">
+      <i class="large material-icons">add</i>
+    </a>
+  </div>
+
+    <div id="side-form" class="sidenav side-form">
+    <form class="container" id="recipe-form" novalidate>
+        <h5 class="center">New Recipe</h5>
+        
+        <div class="input-field">
+        <input 
+          id="title" 
+          type="text" 
+          name="title" 
+          placeholder=" "
+          class="validate" 
+          aria-label="Recipe name"
+          maxlength="100">
+        <label for="title">Recipe Name</label>
+        </div>
+
+        <div class="input-field">
+        <input 
+          id="ingredients" 
+          type="text" 
+          name="ingredients" 
+          placeholder=" "
+          class="validate" 
+          aria-label="Recipe ingredients"
+          maxlength="200">
+        <label for="ingredients">Ingredients (e.g. Tomato, Cheese)</label>
+        </div>
+
+        <div class="center">
+        <button 
+          type="submit" 
+          class="btn-large submit-btn-custom waves-effect waves-light" 
+          aria-label="Add recipe to vault">
+            Add to Vault
+        </button>
+        </div>
+    </form>
+    </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
